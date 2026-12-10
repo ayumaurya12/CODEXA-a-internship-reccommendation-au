@@ -1,0 +1,6 @@
+{
+  "name": "CODEXA",
+  "description": "CODEXA – AI-Based Internship Recommendation System helping college students discover matching internships using weighted skills, domain, experience, and location scoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
